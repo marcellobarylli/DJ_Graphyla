@@ -1,7 +1,7 @@
 {
   "app": "dj-graphyla",
   "schemaVersion": 3,
-  "exportedAt": "2026-11-11T06:57:43.155Z",
+  "exportedAt": "2026-11-30T20:56:40.705Z",
   "crate": {
     "id": "ae27b4e9-9f8b-4b2d-8892-e411425b76c9",
     "name": "B2acid2B_M"
@@ -13,10 +13,11 @@
       "artist": "Trickfinger",
       "bpm": null,
       "key": "",
+      "energy": 36,
       "tags": [],
       "notes": "Cool part ~2min",
       "createdAt": "2026-11-11T06:48:44.069Z",
-      "updatedAt": "2026-11-11T06:48:44.069Z"
+      "updatedAt": "2026-11-11T07:12:12.323Z"
     },
     {
       "id": "ed638c07-762a-4520-9d9b-bc703ddb608e",
@@ -24,10 +25,146 @@
       "artist": "Patricia",
       "bpm": null,
       "key": "",
+      "energy": 70,
       "tags": [],
       "notes": "",
       "createdAt": "2026-11-11T06:52:02.510Z",
-      "updatedAt": "2026-11-11T06:52:02.510Z"
+      "updatedAt": "2026-11-11T07:11:52.985Z"
+    },
+    {
+      "id": "b8696a78-4833-45c4-8f4e-3a96b7d60802",
+      "title": "Melting Upwards",
+      "artist": "PATRICIA",
+      "bpm": null,
+      "key": "",
+      "tags": [],
+      "notes": "",
+      "createdAt": "2026-11-11T06:59:50.488Z",
+      "updatedAt": "2026-11-11T06:59:50.488Z"
+    },
+    {
+      "id": "898c91c5-7009-4af2-97fa-1ba5efa246d4",
+      "title": "Rolling Boil",
+      "artist": "PATRICIA",
+      "bpm": null,
+      "key": "",
+      "energy": 23,
+      "tags": [],
+      "notes": "",
+      "createdAt": "2026-11-11T07:26:24.617Z",
+      "updatedAt": "2026-11-11T07:26:24.617Z"
+    },
+    {
+      "id": "4f5aa76a-fe39-4030-80ec-7740470f9adb",
+      "title": "Inside Your Mind",
+      "artist": "Innellea",
+      "bpm": null,
+      "key": "",
+      "energy": 84,
+      "tags": [],
+      "notes": "",
+      "createdAt": "2026-11-11T07:32:14.214Z",
+      "updatedAt": "2026-11-11T07:32:14.214Z"
+    },
+    {
+      "id": "776688eb-6cac-4ba4-8085-edae741ad5b3",
+      "title": "Femton",
+      "artist": "TM404",
+      "bpm": null,
+      "key": "",
+      "tags": [],
+      "notes": "",
+      "createdAt": "2026-11-11T15:53:57.123Z",
+      "updatedAt": "2026-11-11T15:53:57.123Z"
+    },
+    {
+      "id": "2d975c32-2f5d-4ade-a5b1-cc28a9cd2070",
+      "title": "Anja Motherless",
+      "artist": "John Frusciante",
+      "bpm": null,
+      "key": "",
+      "energy": 68,
+      "tags": [],
+      "notes": "",
+      "createdAt": "2026-11-12T10:51:38.981Z",
+      "updatedAt": "2026-11-12T10:51:38.981Z"
+    },
+    {
+      "id": "51571196-2231-48a2-bdd4-e186b947121d",
+      "title": "Ur Soul And Mine",
+      "artist": "Gil Scott-Heron",
+      "bpm": null,
+      "key": "",
+      "tags": [],
+      "notes": "",
+      "createdAt": "2026-11-30T20:44:16.850Z",
+      "updatedAt": "2026-11-30T20:44:16.850Z"
+    },
+    {
+      "id": "1b8fe845-56bf-4049-b307-5f09901eb844",
+      "title": "Get Got",
+      "artist": "Death Grips",
+      "bpm": 173.7,
+      "key": "",
+      "tags": [],
+      "notes": "",
+      "createdAt": "2026-11-30T20:47:45.648Z",
+      "updatedAt": "2026-11-30T20:47:45.648Z"
+    },
+    {
+      "id": "f8ec0169-7183-40b0-b857-4f3bf8798b5b",
+      "title": "SeeSaw (Club Version)",
+      "artist": "Jamie xx",
+      "bpm": null,
+      "key": "",
+      "tags": [],
+      "notes": "",
+      "createdAt": "2026-11-30T20:50:54.789Z",
+      "updatedAt": "2026-11-30T20:50:54.789Z"
+    },
+    {
+      "id": "d9af355e-2615-4ab2-ade5-5c61aaa054fa",
+      "title": "wo sao ni",
+      "artist": "Helena Gao",
+      "bpm": null,
+      "key": "",
+      "tags": [],
+      "notes": "",
+      "createdAt": "2026-11-30T20:51:42.098Z",
+      "updatedAt": "2026-11-30T20:51:42.098Z"
+    },
+    {
+      "id": "facea92d-2edf-4bc8-8123-a91f423d485e",
+      "title": "On Embers",
+      "artist": "Evian Christ",
+      "bpm": null,
+      "key": "",
+      "tags": [],
+      "notes": "",
+      "createdAt": "2026-11-30T20:53:26.288Z",
+      "updatedAt": "2026-11-30T20:53:26.288Z"
+    },
+    {
+      "id": "168965ad-3835-4358-92c4-889d1bff42b2",
+      "title": "Track 1",
+      "artist": "Flume",
+      "bpm": null,
+      "key": "",
+      "tags": [],
+      "notes": "",
+      "createdAt": "2026-11-30T20:54:59.788Z",
+      "updatedAt": "2026-11-30T20:54:59.788Z"
+    },
+    {
+      "id": "5cb66fd6-da25-4131-8f77-d6b5690d337b",
+      "title": "Sex Life",
+      "artist": "Tracey",
+      "bpm": null,
+      "key": "",
+      "tags": [],
+      "notes": "",
+      "createdAt": "2026-11-30T20:56:10.506Z",
+      "updatedAt": "2026-11-30T20:56:10.506Z"
     }
   ],
   "transitions": [],
@@ -35,7 +172,7 @@
   "shop": {
     "by": "kokopenny",
     "uploadedAt": "2026-11-11T06:49:23.254Z",
-    "updatedAt": "2026-11-11T06:57:43.155Z",
+    "updatedAt": "2026-11-30T20:56:40.705Z",
     "updatedBy": "kokopenny"
   }
 }
