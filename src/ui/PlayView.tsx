@@ -11,7 +11,7 @@ import { useEffect, useState } from 'react';
 import * as L from '../domain/live';
 import { formatBpm } from '../domain/tempo';
 import type { DjSet, GraphData, SongId } from '../domain/types';
-import { danceSpin, setDanceStart, stopDancing } from '../state/dance';
+import { DANCING_ENABLED, danceSpin, setDanceStart, stopDancing } from '../state/dance';
 import { goBack, linkTo, navigate, paths } from '../state/router';
 import { useStore } from '../state/store';
 import { BpmBadge, EmptyState, EnergyBadge, KeyBadge, SongSearch, TopBar, VariantRow, useEnergyStyle } from './components';
@@ -99,7 +99,9 @@ function useWakeLock() {
  * after a restart, they stand still; leaving play mode stops them.
  */
 function useDancers(bpm: number | null, startedAt: number | null) {
-  useEffect(() => setDanceStart(bpm, startedAt), [bpm, startedAt]);
+  useEffect(() => {
+    if (DANCING_ENABLED) setDanceStart(bpm, startedAt);
+  }, [bpm, startedAt]);
   useEffect(() => stopDancing, []);
 }
 
@@ -266,7 +268,7 @@ function Player({ mode, graph, initial }: { mode: Mode; graph: GraphData; initia
     const at = Date.now();
     setLive({ session: L.advance(session, upNext), clock: { startedAt: at } });
     // The DJs (start dancing if they weren't and) spin for two beats from this moment, landing on their new beat.
-    danceSpin(at);
+    if (DANCING_ENABLED) danceSpin(at);
     setChosen(null);
     setShowOthers(false);
     setJumping(false);

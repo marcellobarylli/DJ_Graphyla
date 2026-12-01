@@ -18,6 +18,14 @@ export interface DanceFloor {
   spinAt: number | null;
 }
 
+/**
+ * Kill switch: false turns the dancing off completely. The DJs stand still,
+ * play mode hides "Get the DJs dancing", the dance sheets are never
+ * downloaded and the dance floor never turns on. The code and the sheets stay
+ * in place; set this back to true to bring the dancing back.
+ */
+export const DANCING_ENABLED = false;
+
 export const DEFAULT_DANCE_BPM = 120;
 
 /**

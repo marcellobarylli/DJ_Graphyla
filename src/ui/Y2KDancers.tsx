@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import manDance from '../assets/y2k/man-dance.webp';
 import womanDance from '../assets/y2k/woman-dance.webp';
-import { danceFrame, getDanceFloor, useDanceFloor } from '../state/dance';
+import { DANCING_ENABLED, danceFrame, getDanceFloor, useDanceFloor } from '../state/dance';
 import { useTheme } from '../state/theme';
 import { DJ_SHEET } from './djSheet';
 import { useMedia } from './useMedia';
@@ -9,10 +9,13 @@ import { useMedia } from './useMedia';
 /** Where the chrome DJs are shown (styles.css, .y2k-chrome-dj). */
 const WIDE = '(min-width: 1100px)';
 
-/** True where the chrome DJs are on screen: Y2K Futurism on a wide screen. */
+/**
+ * True where the chrome DJs are on screen and can dance: Y2K Futurism on a
+ * wide screen, with dancing enabled (state/dance.ts, DANCING_ENABLED).
+ */
 export function useDancersShown(): boolean {
   const wide = useMedia(WIDE);
-  return useTheme().id === 'futurism' && wide;
+  return DANCING_ENABLED && useTheme().id === 'futurism' && wide;
 }
 
 /** Downloads and decodes both dance sheets; true once they are ready. */
@@ -54,7 +57,7 @@ export function Y2KDancers() {
   const woman = useRef<HTMLSpanElement>(null);
   const { on } = useDanceFloor();
   const wide = useMedia(WIDE);
-  const dancing = on && wide;
+  const dancing = DANCING_ENABLED && on && wide;
   const ready = useSheets(dancing);
 
   useEffect(() => {

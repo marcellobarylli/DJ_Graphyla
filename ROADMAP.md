@@ -144,6 +144,7 @@ A live companion screen while DJing a set (the app plays no audio; the songs pla
       `npm run art:y2k -- man-dance woman-dance` renders two 24-frame sprite sheets, downloaded only
       the first time they dance on a wide screen. They dance even with reduced motion (which only
       sets the lightning's default): dancing is the point of them in play mode
+      — **currently disabled** (`DANCING_ENABLED = false` in `src/state/dance.ts`; files kept)
 - [x] Y2K Futurism is the default look for a first visit (a look picked before is kept)
 - [x] Headings and flavour text in your own font file (e.g. Xylem, which can't be shipped), picked
       in the look panel and kept on the device; Orbitron otherwise
